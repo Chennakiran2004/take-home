@@ -19,20 +19,14 @@ This document details the exact, raw sequence of prompts sent to the AI coding a
 **Prompt:**
 > before implementing the plan 
 > 
-> [5:01 PM, 8/4/2026] +91 82692 80399: design for the Indian market —
 > who's landing on this page
 > what device they're on
 > what layout builds trust for medical websites (not just what said by ai, research on some applications)
 > what should actually rank
 >  
 > along with the reasoning part of these things
-> [5:01 PM, 8/4/2026] +91 82692 80399: frontend part , layout, structuring, content managing, mainly SEO is very very important
->  
-> because vallu backend em develop cheymani cheppaledhu already api's ichi frontend build chey mannaru
->  
-> so dini midha main priority vuntey select avvachu
-> 
-> and don't give the plan for the whoel give me thep aln step by step 
+
+> and don't give the plan for the whole give me thep aln step by step 
 
 **Agent Action:**
 * Performed research on design patterns of top Indian health apps (Tata 1mg, Practo, Netmeds, Apollo Pharmacy).
