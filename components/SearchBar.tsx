@@ -12,7 +12,7 @@ interface SearchBarProps {
 export function SearchBar({
   initialValue = '',
   onSearch,
-  placeholder = 'Search medicines (e.g. Paracetamol, Ibuprofen)...',
+  placeholder = 'Search medicine or brand name...',
   isLoading = false
 }: SearchBarProps) {
   const [value, setValue] = useState(initialValue);
@@ -80,7 +80,7 @@ export function SearchBar({
           value={value}
           onChange={(e) => setValue(e.target.value)}
           placeholder={placeholder}
-          className="w-full pl-11 pr-12 py-3.5 bg-white border border-slate-200 text-slate-800 rounded-full text-base font-sans font-normal shadow-sm outline-none transition duration-150 focus:border-teal-500 focus:ring-2 focus:ring-teal-100 placeholder-slate-400"
+          className="w-full pl-11 pr-28 py-3.5 bg-white border border-gray-200 text-gray-900 rounded-xl text-base font-sans font-normal shadow-sm outline-none transition duration-150 focus:border-green-500 focus:ring-2 focus:ring-green-100 placeholder-gray-400"
           aria-label="Medicine search"
         />
 
@@ -88,7 +88,7 @@ export function SearchBar({
           <button
             type="button"
             onClick={handleClear}
-            className="absolute inset-y-0 right-20 pr-3.5 flex items-center text-slate-400 hover:text-slate-600 transition"
+            className="absolute inset-y-0 right-24 pr-3.5 flex items-center text-gray-400 hover:text-gray-600 transition"
             aria-label="Clear search"
           >
             <svg
@@ -112,7 +112,7 @@ export function SearchBar({
         <button
           type="submit"
           disabled={!value.trim() || isLoading}
-          className="absolute right-1.5 px-5 py-2 bg-teal-600 hover:bg-teal-700 disabled:bg-slate-200 disabled:text-slate-400 text-white rounded-full text-sm font-semibold transition shadow-sm outline-none focus:ring-2 focus:ring-teal-400"
+          className="absolute right-1.5 px-5 py-2 bg-green-600 hover:bg-green-700 disabled:bg-gray-200 disabled:text-gray-400 text-white rounded-xl text-sm font-semibold transition shadow-sm outline-none focus:ring-2 focus:ring-green-400"
         >
           Search
         </button>

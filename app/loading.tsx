@@ -5,21 +5,24 @@ import { SkeletonLoader } from '@/components/SkeletonLoader';
 
 export default function Loading() {
   return (
-    <div className="flex flex-col min-h-screen bg-slate-50">
+    <div className="flex flex-col min-h-screen bg-[#FAFAFA]">
       <AppHeader />
 
       <HeroSection>
-        {/* Search bar shimmer — stands in for <SearchForm> while page loads */}
-        <div className="w-full h-12 bg-slate-100 rounded-full animate-pulse" />
+        <div className="w-full h-14 bg-gray-100 rounded-xl animate-pulse" />
       </HeroSection>
 
-      {/* Only the results area shimmers */}
-      <div className="flex-1 w-full max-w-3xl mx-auto px-4 sm:px-6 py-8">
-        <div className="flex items-center justify-between mb-5">
-          <div className="h-3 w-32 bg-slate-100 rounded animate-pulse" />
-          <div className="h-3 w-24 bg-slate-100 rounded animate-pulse" />
+      <div className="flex-1 w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <div className="flex flex-col lg:flex-row gap-8">
+          <div className="flex-1 min-w-0">
+            <div className="h-4 w-40 bg-gray-100 rounded animate-pulse mb-4" />
+            <SkeletonLoader type="list" count={5} />
+          </div>
+          <div className="w-full lg:w-64 xl:w-72 shrink-0 space-y-4">
+            <div className="bg-white border border-gray-200 rounded-2xl p-5 h-40 animate-pulse" />
+            <div className="bg-blue-50 border border-blue-200 rounded-2xl p-5 h-28 animate-pulse" />
+          </div>
         </div>
-        <SkeletonLoader type="list" count={4} />
       </div>
     </div>
   );
