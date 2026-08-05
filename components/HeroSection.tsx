@@ -19,7 +19,7 @@ function MedicineIllustration() {
       <rect x="152" y="144" width="56" height="3" rx="1.5" fill="#F3F4F6" />
       <rect x="156" y="154" width="48" height="3" rx="1.5" fill="#F3F4F6" />
       {/* Pills scattered */}
-      <ellipse cx="88" cy="190" rx="22" ry="10" rx2="10" fill="#BBF7D0" stroke="#16A34A" strokeWidth="1.5" transform="rotate(-30 88 190)" />
+      <ellipse cx="88" cy="190" rx="22" ry="10" fill="#BBF7D0" stroke="#16A34A" strokeWidth="1.5" transform="rotate(-30 88 190)" />
       <line x1="76" y1="180" x2="100" y2="200" stroke="#16A34A" strokeWidth="1.5" />
       <ellipse cx="272" cy="170" rx="22" ry="10" fill="#BBF7D0" stroke="#16A34A" strokeWidth="1.5" transform="rotate(20 272 170)" />
       <line x1="259" y1="164" x2="285" y2="176" stroke="#16A34A" strokeWidth="1.5" />
